@@ -1,0 +1,25 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables & secrets
+.env
+.env.*
+api.txt
+
+# Local runtime uploads, generated databases & logs
+uploads/
+database/*.db
+*.log
+app_logs.txt
+
+# OS files
+.DS_Store
+Thumbs.db
